@@ -144,6 +144,7 @@ _Tools and software related to the Remote Procedure Call interface for API Endpo
 - [icon-sdk-java](https://github.com/icon-project/icon-sdk-java) - Official ICON SDK for Java based on ICON JSON-RPC API V3
 - [icon-sdk-js](https://github.com/icon-project/icon-sdk-js) - Official ICON SDK for JavaScript based on ICON JSON-RPC API V3
 - [rhizome-contract-explorer](https://github.com/rhizome-labs/rhizome-contract-explorer) - A web application for querying and interacting with ICON smart contracts
+- [OpenChainBench ICON RPC](https://openchainbench.com/benchmarks/icon-rpc) - Live latency leaderboard for free public ICON RPC endpoints, probed every 60 seconds from 3 regions (no API key required)
 
 ## Templating
 _Templating for bootstrapping smart contracts and other software in the ICON ecosystem_
